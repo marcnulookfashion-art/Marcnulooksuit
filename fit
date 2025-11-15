@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suit Color Designer | Marc Nu Look Fashion Inc.</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    background-color: #f4f4f4;
+  }
+
+  h1 {
+    margin-bottom: 20px;
+  }
+
+  .suit {
+    margin: 20px auto;
+    width: 200px;
+    height: 400px;
+    position: relative;
+  }
+
+  .jacket, .shirt, .tie, .pants {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    transition: background-color 0.3s;
+  }
+
+  .jacket {
+    top: 0;
+    height: 150px;
+    background-color: #2c3e50;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+  }
+
+  .shirt {
+    top: 50px;
+    height: 100px;
+    background-color: #ecf0f1;
+    z-index: 1;
+  }
+
+  .tie {
+    top: 60px;
+    height: 90px;
+    width: 40px;
+    background-color: #e74c3c;
+    margin: 0 auto;
+    border-radius: 5px;
+    z-index: 2;
+  }
+
+  .pants {
+    top: 150px;
+    height: 250px;
+    background-color: #34495e;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+
+  .color-picker {
+    margin: 10px;
+  }
+
+  label {
+    font-weight: bold;
+  }
+
+  footer {
+    margin-top: 40px;
+    font-size: 14px;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+
+<h1>Suit Color Designer</h1>
+
+<div class="suit">
+  <div class="jacket"></div>
+  <div class="shirt"></div>
+  <div class="tie"></div>
+  <div class="pants"></div>
+</div>
+
+<div class="controls">
+  <div class="color-picker">
+    <label for="jacketColor">Jacket Color: </label>
+    <input type="color" id="jacketColor" value="#2c3e50">
+  </div>
+
+  <div class="color-picker">
+    <label for="shirtColor">Shirt Color: </label>
+    <input type="color" id="shirtColor" value="#ecf0f1">
+  </div>
+
+  <div class="color-picker">
+    <label for="tieColor">Tie Color: </label>
+    <input type="color" id="tieColor" value="#e74c3c">
+  </div>
+
+  <div class="color-picker">
+    <label for="pantsColor">Pants Color: </label>
+    <input type="color" id="pantsColor" value="#34495e">
+  </div>
+</div>
+
+<script>
+  const jacket = document.querySelector('.jacket');
+  const shirt = document.querySelector('.shirt');
+  const tie = document.querySelector('.tie');
+  const pants = document.querySelector('.pants');
+
+  document.getElementById('jacketColor').addEventListener('input', (e) => {
+    jacket.style.backgroundColor = e.target.value;
+  });
+
+  document.getElementById('shirtColor').addEventListener('input', (e) => {
+    shirt.style.backgroundColor = e.target.value;
+  });
+
+  document.getElementById('tieColor').addEventListener('input', (e) => {
+    tie.style.backgroundColor = e.target.value;
+  });
+
+  document.getElementById('pantsColor').addEventListener('input', (e) => {
+    pants.style.backgroundColor = e.target.value;
+  });
+</script>
+
+<footer>
+  &copy; 2025 Marc Nu Look Fashion Inc. All rights reserved.  
+  Designed & Developed by Marc Nu Look Fashion Inc.
+</footer>
+
+</body>
+</html>
